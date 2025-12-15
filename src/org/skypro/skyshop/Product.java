@@ -11,7 +11,7 @@ public class Product {
         this.price = price;
     }
 
-    //геттеры nameProduct and priceProduct
+     //геттеры nameProduct and priceProduct
     public String getName() {
         return name;
     }

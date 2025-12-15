@@ -49,7 +49,7 @@ public class ProductBasket {
         }
         System.out.println("итоговая цена = " + getTotalPrice());
     }
-    //метод проверки наличия товара в корзине
+     //метод проверки наличия товара в корзине
     public boolean containProduct(String productName) {
         for (int i = 0; i < count; i++) {
             if (products[i] != null && products[i].getName().equalsIgnoreCase(productName)) {

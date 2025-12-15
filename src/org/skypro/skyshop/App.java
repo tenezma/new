@@ -13,7 +13,7 @@ public class App {
         Product water = new Product("Вода", 3);
 
         ProductBasket basket = new ProductBasket();
-        //1 добавление продуктов в корзину
+         //1 добавление продуктов в корзину
         basket.addProduct(bread);
         basket.addProduct(lemon);
         basket.addProduct(milk);
